@@ -27,7 +27,8 @@ print("c:", c)
 print("d:", d)
 ```
 ## Output
-![alt text](Module1/ex2.png)
+<img width="1261" height="366" alt="Screenshot 2026-05-24 194459" src="https://github.com/user-attachments/assets/f3c68e81-ff2d-4d17-8875-39782da8d1ad" />
+
 
 ## Result
 Thus the given program executed Successfully
