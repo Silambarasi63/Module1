@@ -15,8 +15,8 @@ print('a')
 ```
 
 ## Output
+<img width="1390" height="217" alt="Screenshot 2026-05-24 194813" src="https://github.com/user-attachments/assets/05d948cb-465b-4650-b8f4-95d13dd85f53" />
 
-![alt text](Module1/ex3.png)
 
 ## Result
 Thus the given program executed Successfully.
