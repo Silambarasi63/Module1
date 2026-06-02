@@ -24,7 +24,8 @@ print("Imaginary part:", x.imag)
 ```
 
 ## Output
-![alt text](Module1/ex4.png)
+<img width="1219" height="369" alt="Screenshot 2026-05-24 195207" src="https://github.com/user-attachments/assets/97f620da-ddc1-4ba5-9749-e6881c224fc3" />
+
 
 ## Result
 Thus the given program executed Successfully.
